@@ -1,0 +1,25 @@
+PATH
+  remote: .
+  specs:
+    puma-status (1.7)
+      net_http_unix (~> 0.2)
+      parallel (~> 1)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    net_http_unix (0.2.2)
+    nio4r (2.7.4)
+    parallel (1.27.0)
+    puma (7.0.3)
+      nio4r (~> 2.0)
+
+PLATFORMS
+  arm64-darwin-22
+
+DEPENDENCIES
+  puma (= 7.0.3)
+  puma-status!
+
+BUNDLED WITH
+   2.4.12
