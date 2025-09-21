@@ -1,0 +1,5 @@
+---
+pid: 414
+control_url: tcp://127.0.0.1:9293
+control_auth_token: secret6
+running_from: "/app"
